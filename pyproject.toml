@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["RAG"]
+
+[project]
+name = "rag-chat"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "gradio>=4.0.0",
+    "faker>=40.4.0",
+    "langchain>=1.2.10",
+    "langchain-text-splitters>=0.3.0",
+    "openai>=1.0.0",
+    "pandas>=3.0.0",
+    "pinecone>=3.0.0",
+    "python-dotenv>=1.0.0",
+    "reportlab>=4.4.10",
+    "tiktoken>=0.12.0",
+]
+
+[project.scripts]
+index = "RAG.indexing:main"

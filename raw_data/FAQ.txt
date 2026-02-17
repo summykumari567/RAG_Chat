@@ -1,0 +1,145 @@
+# Frequently Asked Questions (FAQ)
+
+## 1. Shipping & Delivery
+
+### 1.1 How long does shipping take?
+
+Standard shipping typically takes between 3–7 business days depending on your delivery location. Orders placed during weekends or public holidays may experience slight delays. Estimated delivery timelines are displayed at checkout before payment confirmation.
+
+### 1.2 Do you offer express or same-day delivery?
+
+Yes, express delivery is available in select metro cities. Same-day delivery may be available for eligible products ordered before the daily cut-off time. Availability depends on stock location and delivery address.
+
+### 1.3 Can I track my order in real-time?
+
+Absolutely. Once your order is dispatched, you will receive an email and SMS containing the tracking number and courier partner details. You can also track the shipment through the “My Orders” section in your account dashboard.
+
+### 1.4 What happens if my order is delayed?
+
+In rare cases of delays due to logistics issues, weather conditions, or high demand periods, customers will be notified proactively. If your order exceeds the estimated delivery window, you may contact customer support for assistance or possible compensation where applicable.
+
+---
+
+## 2. Returns & Refunds
+
+### 2.1 What is the standard return window?
+
+Most products are eligible for return within 30 days from the date of delivery. However, certain categories such as electronics or fashion items may have category-specific return windows (e.g., 7–14 days).
+
+### 2.2 How do I initiate a return?
+
+To initiate a return:
+
+1. Log into your account.
+2. Navigate to “My Orders.”
+3. Select the product.
+4. Click “Request Return.”
+5. Choose the return reason and schedule pickup.
+
+### 2.3 How long does it take to receive a refund?
+
+Refunds are processed within 5–7 business days after the returned product passes quality inspection. Refund timelines may vary depending on your payment provider.
+
+### 2.4 Are there products that cannot be returned?
+
+Yes. The following categories are typically non-returnable:
+
+* Personal care products
+* Perishable goods
+* Customized or personalized items
+* Digital downloads
+* Gift cards
+
+---
+
+## 3. Payments & Billing
+
+### 3.1 What payment methods are supported?
+
+We support:
+
+* Credit Cards
+* Debit Cards
+* UPI
+* Net Banking
+* EMI
+* Digital Wallets
+* Cash on Delivery (where available)
+
+### 3.2 Is my payment information secure?
+
+Yes. All transactions are processed via encrypted secure gateways compliant with PCI-DSS standards. We do not store your full card details on our servers.
+
+### 3.3 Can I request an invoice?
+
+Yes. You can download your invoice from the “My Orders” section anytime after the order is confirmed.
+
+---
+
+## 4. Products & Warranty
+
+### 4.1 Are products covered under warranty?
+
+Many products come with manufacturer warranties. Warranty duration and coverage details are listed on the product page.
+
+### 4.2 How do I claim warranty?
+
+Customers may contact the manufacturer directly or reach out to our support team for assistance with warranty claims.
+
+### 4.3 Are product images accurate?
+
+We strive for accuracy; however, slight variations may occur due to lighting, screen settings, or manufacturing updates.
+
+---
+
+## 5. Account & Support
+
+### 5.1 How do I create an account?
+
+Click “Sign Up” on the homepage, enter your email or mobile number, and verify your account via OTP or email confirmation.
+
+### 5.2 How can I contact customer support?
+
+Support is available via:
+
+* Live chat
+* Email support
+* 24/7 helpline number
+* Ticketing system in your account
+
+### 5.3 Can I cancel my order?
+
+Orders can be canceled before they are shipped. Once shipped, you must initiate a return instead.
+
+---
+
+## 6. Discounts & Promotions
+
+### 6.1 How do I apply a discount code?
+
+Enter the promo code at checkout before completing payment. Only one coupon can be applied per order unless specified otherwise.
+
+### 6.2 Why is my coupon not working?
+
+Coupons may fail due to:
+
+* Expiry
+* Category restrictions
+* Minimum order value not met
+* One-time usage limit exceeded
+
+---
+
+## 7. Privacy & Data Protection
+
+### 7.1 How is my data protected?
+
+We follow industry-standard encryption and data protection policies. Customer data is handled in compliance with applicable privacy laws.
+
+### 7.2 Can I delete my account?
+
+Yes. You may request account deletion by contacting support. Data retention policies may apply as per regulatory requirements.
+
+---
+
+This FAQ document is subject to periodic updates to ensure clarity and transparency for our customers.
